@@ -8,9 +8,14 @@ const inter = Inter({ subsets: ["latin"], display: "swap" });
 export const metadata: Metadata = {
   title: "CampusDesk AI | Presidency University Helpdesk",
   description: "Ask campus questions in plain language and get answers grounded in university information.",
+  openGraph: {
+    title: "CampusDesk AI | Presidency University Helpdesk",
+    description: "Ask campus questions in plain language and get answers grounded in university information.",
+    type: "website",
+  },
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0f2a47" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
